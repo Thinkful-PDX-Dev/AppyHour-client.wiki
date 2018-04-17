@@ -6,6 +6,6 @@ The AppyHour project was started by the staff, mentors, and students of Thinkful
 
 This wiki will serve as the home base for app instructions, milestone plans, feature requests, and more.
 
-Pages:
-• Milestone Lists
-• 
+**AppyHour Wiki Pages:**
+* <a href="Milestone-Lists">Milestone Lists</a>
+* <a href="Feature-Requests">Feature Requests</a>
