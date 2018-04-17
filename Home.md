@@ -11,6 +11,9 @@ This wiki will serve as the home base for app instructions, milestone plans, fea
 * <a href="Milestone-Lists">Milestone Lists</a>
 * <a href="Feature-Requests">Feature Requests</a>
 
-Look for some issues:
-[Client Issues](https://github.com/Thinkful-PDX-Dev/AppyHour-client/issues)
-[API Issues](https://github.com/Thinkful-PDX-Dev/AppyHour-api/issues)
+
+***
+
+**Look for some issues:**
+* [Client Issues](https://github.com/Thinkful-PDX-Dev/AppyHour-client/issues)
+* [API Issues](https://github.com/Thinkful-PDX-Dev/AppyHour-api/issues)
