@@ -11,7 +11,7 @@ All code submissions should be submitted via pull requests. Please read gitHubs 
 ``git clone https://github.com/Thinkful-PDX-Dev/AppyHour-api.git . `` will clone the api repo to the current directory you are in.
 
 2. make sure you have the latest and greatest from master by doing a ``git pull`` while in the master branch
-3. make a new branch > '`git checkout -b yourinitials-issuenumber`` or whatever branch name makes the most sense if no issue exists.
+3. make a new branch > '`git checkout -b yourinitials-issuenumber`` (or whatever branch name makes the most sense if no issue exists(.
 4. Make your changes.
 5. commit your changes. In a terminal window, go to the project repo folder.
   * ``git add .`` 
