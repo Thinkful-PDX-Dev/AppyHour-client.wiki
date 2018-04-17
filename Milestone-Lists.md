@@ -1,6 +1,6 @@
 # Milestones broken down into features
 
-## Milestone 1: Up and running (define this more granular)
+## Milestone v0.1: Up and running (define this more granular)
 Description: Get a very simple app running -- just enough for people to start adding to. A database, a front end, some connectivity.
 1. Database connectivity
 2. Four basic fields: name, address, hours, description
@@ -9,12 +9,12 @@ Description: Get a very simple app running -- just enough for people to start ad
 5. Put these milestone features in gitHub as issues
 6. Find a hosting solution
 
-## Milestone 2: Build out the basics (define this more granular)
+## Milestone v0.2: Build out the basics (define this more granular)
 Description: 
 1. Gather some data
 2. Add more basic fields: images, neighborhood, booze types field: ['beer', 'wine', 'cider', 'hard alcohol']
 3. Improved UI: assign UI designers and work on design process and approval
 4. Put these milestone features in gitHub as issues.
 
-## Milestone 3: Google Maps and images
+## Milestone v0.3: Google Maps and images
 Description: Integrate Google Maps API using address field. Add 1-3 images for each bar.
