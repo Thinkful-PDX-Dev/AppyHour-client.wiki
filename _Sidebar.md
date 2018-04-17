@@ -1,0 +1,1 @@
+If you are a Portland Thinkful student, alumni, or mentor and would like to contribute, please contact alanna risse on the thinkful slack channel.
