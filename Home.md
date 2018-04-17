@@ -20,4 +20,6 @@ This wiki will serve as the home base for app instructions, milestone plans, fea
 
 
 ***
- 
+## Notes on progress
+_April 17, 2018 Alanna Risse_<br/>
+I'll share notes here about the current progress of the site. A simple paragraph explaining where we are, where we could use help, etc. To serve as sort of a "We're here now and here's where we're going next" statement.
