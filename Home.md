@@ -17,3 +17,7 @@ This wiki will serve as the home base for app instructions, milestone plans, fea
 **Look for some issues:**
 * [Client Issues](https://github.com/Thinkful-PDX-Dev/AppyHour-client/issues)
 * [API Issues](https://github.com/Thinkful-PDX-Dev/AppyHour-api/issues)
+
+
+***
+ 
