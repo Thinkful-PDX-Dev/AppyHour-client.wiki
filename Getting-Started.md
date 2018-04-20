@@ -2,9 +2,9 @@
 
 All code submissions should be submitted via pull requests. Please read gitHubs docs on [how to create a pull request](https://help.github.com/articles/creating-a-pull-request/).
 
-## Get the code:
-- Go to the client code repo: https://github.com/Thinkful-PDX-Dev/AppyHour-client 
-- or the api code repo: https://github.com/Thinkful-PDX-Dev/AppyHour-api
+## Check out the repos:
+- client repo: https://github.com/Thinkful-PDX-Dev/AppyHour-client 
+- api repo: https://github.com/Thinkful-PDX-Dev/AppyHour-api
 
 ## Install the app and make your first contribution!
 1. In a terminal window, find/create a good directory to add the AppyHour project. 
